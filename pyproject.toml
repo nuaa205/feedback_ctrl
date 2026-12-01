@@ -5,9 +5,38 @@ requires-python = ">=3.12"
 dependencies = [
     "control>=0.10.2",
     "ipykernel>=7.4.0",
-    "ipython>=9.18.1",
+    "ipympl==0.10.0",
+    "ipython==9.19.1",
+    "ipywidgets>=8.1.9",
     "matplotlib>=3.11.2",
+    "nbformat>=4.2.0",
     "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
     "scipy>=1.18.1",
     "sympy>=1.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "black[d,jupyter]>=26.10.1",
+    "ruff>=0.17.6",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E4",   # 基础语法风格问题
+    "E7",   # 语句结构问题
+    "E9",   # 运行时错误相关检查
+    "F",    # Pyflakes：未使用变量、未定义名称等
+    "I",    # Import 排序
+    "B",    # Bugbear：潜在错误和不良实践
 ]
