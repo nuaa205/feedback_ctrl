@@ -20,6 +20,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "black[d,jupyter]>=26.10.1",
+    "jupyterlab>=4.7.0",
     "ruff>=0.17.6",
 ]
 
